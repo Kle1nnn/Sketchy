@@ -12,6 +12,11 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    "app/globals.css",
+    "**/*.css",
+    "globals.css", // or just this file
+    "app/globals.css",
+    "src/styles/**/*.css",
   ]),
 ]);
 
